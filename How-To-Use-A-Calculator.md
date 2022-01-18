@@ -5,7 +5,7 @@ The calculator app is used to perform basic arithmetic calculations.
 
 
 To calculate the cost of a $1 cup of coffee and a $2 sandwich:
-1. On the iPhone device and open the Calculator App
+1. On the iPhone device, open the Calculator App
 2. Press the "AC" button to start a "0"
 3. Then press the 1 button
 4. Then press the + button
